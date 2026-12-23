@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Huan Li's Personal Page</title>
+    <title>Huan Li&apos;s Personal Page</title>
     <description>Remember what should be remembered, and forget what should be forgotten. Alter what is changeable, and accept what is mutable. -- &lt;i&gt;The Catcher in the Rye&lt;/i&gt;
 </description>
     <link>https://longaspire.github.io/</link>
     <atom:link href="https://longaspire.github.io/feed.xml" rel="self" type="application/rss+xml"/>
-    <pubDate>Sun, 31 May 2026 23:05:46 +0800</pubDate>
-    <lastBuildDate>Sun, 31 May 2026 23:05:46 +0800</lastBuildDate>
-    <generator>Jekyll v3.9.3</generator>
+    <pubDate>Wed, 23 Dec 2026 22:49:19 +0800</pubDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:49:19 +0800</lastBuildDate>
+    <generator>Jekyll v4.4.1</generator>
     
       <item>
         <title>The Art of Vibing: Reshaping My Website Using Antigravity and Gemini Flash</title>
@@ -53,7 +53,7 @@
         <title>A New Chapter in My Career</title>
         <description>&lt;dl class=&quot;wp-caption alignright&quot; style=&quot;max-width: 200px&quot;&gt;
 
-&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/ZJU.png&quot; alt=&quot;Zhejiang University&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
+&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/ZJU.png&quot; alt=&quot;Zhejiang University&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
 
 &lt;dd&gt;Zhejiang University&lt;/dd&gt;
 &lt;/dl&gt;
@@ -81,7 +81,7 @@ I believe that my experiences at Aalborg University and my passion for my field 
         <title>Spatial Data Quality in the Internet of Things</title>
         <description>&lt;dl class=&quot;wp-caption alignright&quot; style=&quot;max-width: 200px&quot;&gt;
 
-&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/MALOT.png&quot; alt=&quot;MALOT Project&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
+&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/MALOT.png&quot; alt=&quot;MALOT Project&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
 
 &lt;dd&gt;MALOT Project&lt;/dd&gt;
 &lt;/dl&gt;
@@ -112,7 +112,7 @@ The tutorial utilizes the structure of our survey paper and will be focusing on 
         <title>New Survey Paper about COVID-19 and IoT</title>
         <description>&lt;dl class=&quot;wp-caption alignright&quot; style=&quot;max-width: 200px&quot;&gt;
 
-&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/MALOT.png&quot; alt=&quot;MALOT Project&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
+&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/MALOT.png&quot; alt=&quot;MALOT Project&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
 
 &lt;dd&gt;MALOT Project&lt;/dd&gt;
 &lt;/dl&gt;
@@ -233,7 +233,7 @@ The tutorial utilizes the structure of our survey paper and will be focusing on 
         <title>ISQEA Project Open-sourced</title>
         <description>&lt;dl class=&quot;wp-caption alignright&quot; style=&quot;max-width: 200px&quot;&gt;
 
-&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/IndoorLBS.png&quot; alt=&quot;Indoor-LBS Project&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
+&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/IndoorLBS.png&quot; alt=&quot;Indoor-LBS Project&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
 
 &lt;dd&gt;Indoor-LBS Project&lt;/dd&gt;
 &lt;/dl&gt;
@@ -257,7 +257,7 @@ The tutorial utilizes the structure of our survey paper and will be focusing on 
         <title>Indoor-LBS Project Site Online Now</title>
         <description>&lt;dl class=&quot;wp-caption alignright&quot; style=&quot;max-width: 200px&quot;&gt;
 
-&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/IndoorLBS.png&quot; alt=&quot;Indoor-LBS Project&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
+&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/IndoorLBS.png&quot; alt=&quot;Indoor-LBS Project&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
 
 &lt;dd&gt;Indoor-LBS Project&lt;/dd&gt;
 &lt;/dl&gt;
@@ -281,7 +281,7 @@ The tutorial utilizes the structure of our survey paper and will be focusing on 
         <title>MSCA Project Site Online Now</title>
         <description>&lt;dl class=&quot;wp-caption alignright&quot; style=&quot;max-width: 200px&quot;&gt;
 
-&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/MALOT.png&quot; alt=&quot;MALOT Project&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
+&lt;dt&gt;&lt;a href=&quot;&quot;&gt;&lt;img class=&quot;&quot; src=&quot;/images/MALOT.png&quot; alt=&quot;MALOT Project&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot; /&gt;&lt;/a&gt;&lt;/dt&gt;
 
 &lt;dd&gt;MALOT Project&lt;/dd&gt;
 &lt;/dl&gt;
