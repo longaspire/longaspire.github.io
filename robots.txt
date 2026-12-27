@@ -1,13 +1,24 @@
 User-agent: *
 Disallow: /
 
+# Let these search crawlers read the HTML pages' noindex directives.
 User-agent: Googlebot
+User-agent: Bingbot
 Disallow: /
+Allow: /$
+Allow: /?
+Allow: /index.html
+Allow: /404
+Allow: /categories
+Allow: /post
+Allow: /projects
+Allow: /publication
+Allow: /services
+Allow: /teaching
+Allow: /s/fp
+Allow: /s/hkdata
 
 User-agent: Google-Extended
-Disallow: /
-
-User-agent: Bingbot
 Disallow: /
 
 User-agent: Baiduspider
